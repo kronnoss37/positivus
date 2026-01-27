@@ -1,0 +1,25 @@
+@use 'helpers';
+
+:root {
+  --color-white: #fff;
+  --color-black: #000;
+  --color-gray: #f3f3f3;
+  --color-dark: #191a23;
+  --color-accent: #b9ff66;
+  --color-dark-secondary: #292a32;
+
+  --border-radius: 45px;
+  --border-radius-medium: 14px;
+  --border-radius-small: 7px;
+
+  --border-width: 1px;
+
+  --box-shadow: 0 0 5px 0 var(--color-dark);
+
+  --container-width: $container-desktop-width;
+  --container-padding-x: 20px;
+
+  --transition-duration: 0.2s;
+
+  --font-family: 'Space Grotesk', 'sans-serif';
+}
