@@ -1,0 +1,30 @@
+@use '../../styles/helpers' as *;
+
+.button {
+  @include flex-center(true);
+
+  color: var(--color-white);
+  background-color: var(--color-dark);
+
+  border: none;
+  border-radius: var(--border-radius-medium);
+
+  padding: 20px 35px;
+
+  font-size: 20px;
+
+  transition-property: background-color, border-color;
+  transition-duration: var(--transition-duration);
+  transition-timing-function: ease;
+
+  &:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+  }
+
+  &--transparent {
+    background-color: transparent;
+    color: var(--color-black);
+    border: var(--border-width) solid var(--color-dark);
+  }
+}
