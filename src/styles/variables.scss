@@ -1,4 +1,4 @@
-@use 'helpers';
+@use 'helpers' as *;
 
 :root {
   --color-white: #fff;
@@ -16,7 +16,9 @@
 
   --box-shadow: 0 0 5px 0 var(--color-dark);
 
-  --container-width: $container-desktop-width;
+  // #{$container-desktop-width}px
+  --container-width: #{$container-desktop-width}px;
+  // --container-width: 1240px;
   --container-padding-x: 20px;
 
   --transition-duration: 0.2s;

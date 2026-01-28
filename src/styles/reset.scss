@@ -27,8 +27,6 @@ button {
 }
 
 button,
-label,
-summary,
 a {
   cursor: pointer;
 }
@@ -42,12 +40,12 @@ button {
 
 a {
   color: inherit;
-  // text-decoration: none;
+  text-decoration: none;
 }
 
 html {
   height: 100%;
-  scrollbar-gutter: stable;
+  // scrollbar-gutter: stable;
   scroll-behavior: smooth;
 }
 
