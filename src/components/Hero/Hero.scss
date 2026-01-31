@@ -1,0 +1,49 @@
+@use '@/styles/helpers' as *;
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  row-gap: 70px;
+
+  &__main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    column-gap: 15px;
+  }
+
+  &__body {
+    max-width: 531px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 35px;
+  }
+
+  &__title {
+  }
+
+  &__text {
+    max-width: 500px;
+    font-size: 20px;
+    line-height: var(--line-height-medium);
+  }
+
+  &__button {
+  }
+
+  &__logotypes {
+    &-list {
+      display: flex;
+      justify-content: space-between;
+      column-gap: 10px;
+    }
+
+    &-item {
+    }
+
+    &-image {
+    }
+  }
+}

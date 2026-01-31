@@ -16,12 +16,14 @@
 
   --box-shadow: 0 0 5px 0 var(--color-dark);
 
-  // #{$container-desktop-width}px
   --container-width: #{$container-desktop-width}px;
-  // --container-width: 1240px;
   --container-padding-x: 20px;
+
+  --section-padding-y: 70px;
 
   --transition-duration: 0.2s;
 
   --font-family: 'Space Grotesk', 'sans-serif';
+
+  --line-height-medium: 1.4;
 }

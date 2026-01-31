@@ -1,0 +1,24 @@
+.section {
+  padding-block: var(--section-padding-y);
+
+  &__inner {
+  }
+
+  &__header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    column-gap: 40px;
+    margin-bottom: 80px;
+  }
+
+  &__title {
+  }
+
+  &__description {
+    max-width: 580px;
+  }
+
+  &__body {
+  }
+}
