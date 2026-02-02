@@ -15,8 +15,8 @@ const Section = ({ title, description, children }: SectionProps) => {
     <section className="section">
       <div className="section__inner container">
         {hasHeader && (
-          <header className="section__header header-bg">
-            <h2 className="section__title">{title}</h2>
+          <header className="section__header">
+            <h2 className="section__title title-bg">{title}</h2>
             <div className="section__description">
               <p>{description}</p>
             </div>

@@ -1,0 +1,40 @@
+.services {
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-bottom: 100px;
+  }
+
+  &__item {
+  }
+
+  &__contact {
+    padding-block: 24px;
+
+    &-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      padding-left: 60px;
+
+      background-color: var(--color-gray);
+      border-radius: var(--border-radius);
+    }
+
+    &-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+      row-gap: 26px;
+
+      max-width: 500px;
+    }
+
+    &-image {
+      margin-block: -24px;
+    }
+  }
+}
