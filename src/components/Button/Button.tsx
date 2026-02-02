@@ -1,4 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import classNames from 'classnames'
 import './Button.scss'
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -12,7 +13,11 @@ const Button = ({
   ...restProps
 }: ButtonProps) => {
   return (
-    <button className={`button ${className}`} type={type} {...restProps}>
+    <button
+      className={classNames(className, 'button')}
+      type={type}
+      {...restProps}
+    >
       {children}
     </button>
   )
