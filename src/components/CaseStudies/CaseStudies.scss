@@ -1,0 +1,60 @@
+.studies {
+  padding: 70px 60px;
+  background-color: var(--color-dark);
+
+  border-radius: var(--border-radius);
+
+  &__list {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__item {
+    --studiesItemPaddingX: 64px;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+
+    &:not(:first-child) {
+      padding-left: var(--studiesItemPaddingX);
+      border-left: var(--border-width) solid var(--color-white);
+    }
+
+    &:not(:last-child) {
+      padding-right: var(--studiesItemPaddingX);
+    }
+  }
+
+  &__description {
+    max-width: 286px;
+    color: var(--color-white);
+  }
+
+  &__link {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    column-gap: 15px;
+
+    font-size: 20px;
+    line-height: 1.4;
+
+    color: var(--color-accent);
+
+    transition: opacity var(--transition-duration) ease;
+
+    &:hover {
+      opacity: 0.7;
+    }
+
+    &-label {
+    }
+
+    &-icon {
+      svg {
+        fill: currentColor;
+      }
+    }
+  }
+}
