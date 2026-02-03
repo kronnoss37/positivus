@@ -1,0 +1,103 @@
+.process {
+  &__list {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+
+    list-style: none;
+  }
+
+  &__item {
+  }
+
+  &__accordion {
+    --indicatorRotate: 90deg;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 41px 60px;
+
+    background-color: var(--color-gray);
+    border: var(--border-width) solid var(--color-dark);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+
+    transition-property: background-color, opacity;
+    transition-duration: var(--transition-duration);
+    transition-timing-function: ease;
+
+    &:not([open]):hover {
+      background-color: var(--color-accent);
+      opacity: 0.7;
+    }
+
+    &[open] {
+      background-color: var(--color-accent);
+
+      .process__accordion-indicator::after {
+        --indicatorRotate: 0deg;
+
+        transform: translate(-50%, -50%) rotate(var(--indicatorRotate));
+      }
+    }
+
+    &-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      column-gap: 30px;
+
+      cursor: pointer;
+      list-style: none;
+      user-select: none; // для того, чтобы текст нельзя было выделить
+    }
+
+    &-title {
+      display: flex;
+      align-items: center;
+      column-gap: 25px;
+
+      & > span {
+        font-size: 60px;
+      }
+    }
+
+    &-indicator {
+      position: relative;
+      width: 58px;
+      height: 58px;
+
+      background-color: var(--color-gray);
+      border: var(--border-width) solid var(--color-dark);
+      border-radius: 50%;
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        width: 25px;
+        height: 6px;
+
+        background-color: var(--color-dark);
+      }
+
+      &::after {
+        transform: translate(-50%, -50%) rotate(var(--indicatorRotate));
+
+        transition: transform var(--transition-duration) ease;
+      }
+    }
+
+    &-description {
+      margin-top: 30px;
+      padding-top: 30px;
+      border-top: var(--border-width) solid var(--color-black);
+    }
+  }
+}
