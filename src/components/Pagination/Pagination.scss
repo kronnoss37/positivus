@@ -1,0 +1,43 @@
+@use '@/styles/helpers' as *;
+
+.pagination {
+  --paginationButtonColor: var(--color-white);
+
+  &__list {
+    display: flex;
+    column-gap: 4px;
+  }
+
+  &__item {
+  }
+
+  &__button {
+    @include flex-center;
+
+    width: 30px;
+    height: 30px;
+
+    &.is-active {
+      --paginationButtonColor: var(--color-accent);
+    }
+
+    &.is-last {
+      fill-opacity: 0.1;
+    }
+
+    &:hover {
+      --paginationButtonColor: var(--color-accent);
+      fill-opacity: 1;
+    }
+
+    svg {
+      width: 14px;
+      height: 14px;
+
+      fill: var(--paginationButtonColor);
+      transition-property: fill, fill-opacity;
+      transition-duration: var(--transition-duration);
+      transition-timing-function: ease;
+    }
+  }
+}
