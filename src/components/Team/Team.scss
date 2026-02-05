@@ -1,0 +1,20 @@
+.team {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  &__item {
+  }
+
+  &__button {
+    align-self: flex-end;
+    padding-inline: 75px;
+    line-height: 1.4;
+  }
+}
