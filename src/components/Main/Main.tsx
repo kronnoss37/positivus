@@ -4,6 +4,7 @@ import CaseStudies from '@/components/CaseStudies'
 import WorkingProcess from '@/components/WorkingProcess'
 import Team from '@/components/Team'
 import Reviews from '@/components/Reviews'
+import ContactUs from '@/components/ContactsUs'
 
 const Main = () => {
   return (
@@ -14,6 +15,7 @@ const Main = () => {
       <WorkingProcess />
       <Team />
       <Reviews />
+      <ContactUs />
     </main>
   )
 }
