@@ -18,8 +18,6 @@
   }
 
   &__menu {
-    font-size: 18px;
-
     &-list {
       display: flex;
       column-gap: 40px;
@@ -27,9 +25,9 @@
 
     &-link {
       text-decoration: underline;
-      transition: color var(--transition-duration) ease;
+      @include transition((color));
 
-      &:hover {
+      @include hover {
         color: var(--color-accent);
       }
     }
@@ -43,22 +41,19 @@
 
     &-link {
       @include flex-center;
-
-      height: 30px;
-      width: 30px;
+      @include size(30px);
 
       background-color: var(--color-white);
       border-radius: 50%;
 
-      transition: background-color var(--transition-duration) ease;
+      @include transition((background-color));
 
-      &:hover {
+      @include hover {
         background-color: var(--color-accent);
       }
 
       svg {
-        width: 50%;
-        height: 50%;
+        @include size(50%);
 
         fill: var(--color-black);
       }
@@ -94,18 +89,17 @@
 
       a {
         text-decoration: underline;
-        transition: color var(--transition-duration) ease;
-      }
+        @include transition((color));
 
-      a:hover {
-        color: var(--color-accent);
+        @include hover {
+          color: var(--color-accent);
+        }
       }
     }
   }
 
   &__form {
     display: flex;
-    // justify-content: space-between;
     align-items: center;
     column-gap: 20px;
 
@@ -128,14 +122,14 @@
 
     padding-top: 50px;
     border-top: var(--border-width) solid var(--color-white);
-    line-height: 1.4;
+    line-height: var(--line-height-medium);
   }
 
   &__privacy-policy-link {
     text-decoration: underline;
-    transition: color var(--transition-duration) ease;
+    @include transition((color));
 
-    &:hover {
+    @include hover {
       color: var(--color-accent);
     }
   }

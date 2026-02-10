@@ -10,7 +10,9 @@
   }
 
   &__contact {
-    padding-block: 24px;
+    --servicesContactImageOffsetY: 24px;
+
+    padding-block: var(--servicesContactImageOffsetY);
 
     &-inner {
       display: flex;
@@ -34,7 +36,7 @@
     }
 
     &-image {
-      margin-block: -24px;
+      margin-block: calc(var(--servicesContactImageOffsetY) * -1);
     }
   }
 }

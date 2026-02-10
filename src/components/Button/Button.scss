@@ -12,12 +12,11 @@
   padding: 20px 35px;
 
   font-size: 20px;
+  line-height: var(--line-height-medium);
 
-  transition-property: background-color, border-color, color;
-  transition-duration: var(--transition-duration);
-  transition-timing-function: ease;
+  @include transition((background-color, border-color, color));
 
-  &:hover {
+  @include hover {
     background-color: var(--color-accent);
     border-color: var(--color-accent);
   }
@@ -25,14 +24,14 @@
   &--transparent {
     background-color: transparent;
     color: var(--color-black);
-    border: var(--border-width) solid var(--color-dark);
+    border: var(--border);
   }
 
   &--accent {
     background-color: var(--color-accent);
     color: var(--color-black);
 
-    &:hover {
+    @include hover {
       color: var(--color-accent);
       background-color: var(--color-dark);
     }

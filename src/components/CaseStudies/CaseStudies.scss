@@ -1,3 +1,5 @@
+@use '@/styles/helpers' as *;
+
 .studies {
   padding: 70px 60px;
   background-color: var(--color-dark);
@@ -38,13 +40,13 @@
     column-gap: 15px;
 
     font-size: 20px;
-    line-height: 1.4;
+    line-height: var(--line-height-medium);
 
     color: var(--color-accent);
 
-    transition: opacity var(--transition-duration) ease;
+    @include transition((opacity));
 
-    &:hover {
+    @include hover {
       opacity: 0.7;
     }
 

@@ -15,6 +15,6 @@
   &__button {
     align-self: flex-end;
     padding-inline: 75px;
-    line-height: 1.4;
+    line-height: var(--line-height-medium);
   }
 }

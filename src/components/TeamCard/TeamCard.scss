@@ -8,7 +8,7 @@
   height: 100%;
   padding: 40px 35px;
 
-  border: var(--border-width) solid var(--color-dark);
+  border: var(--border);
   border-radius: var(--border-radius);
   box-shadow: var(--box-shadow);
 
@@ -36,22 +36,20 @@
 
   &__link {
     @include flex-center();
+    @include size(34px);
 
     position: absolute;
 
     top: 0;
     right: 0;
 
-    width: 34px;
-    height: 34px;
-
     background-color: var(--color-black);
     color: var(--color-accent);
     border-radius: 50%;
 
-    transition: transform var(--transition-duration) ease;
+    @include transition((transform));
 
-    &:hover {
+    @include hover {
       transform: scale(1.1);
     }
 

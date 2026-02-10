@@ -43,30 +43,25 @@
   }
 
   &__arrow-button {
+    --reviewsArrowButtonColor: var(--color-white);
+
     @include flex-center;
+    @include size(48px);
 
-    width: 48px;
-    height: 48px;
-
-    &:hover {
-      svg {
-        fill: var(--color-accent);
-      }
+    @include hover {
+      --reviewsArrowButtonColor: var(--color-accent);
     }
 
     &[disabled] {
       cursor: not-allowed;
-      svg {
-        fill: var(--color-gray-secondary);
-      }
+      --reviewsArrowButtonColor: var(--color-gray-secondary);
     }
 
     svg {
-      width: 20px;
-      height: 20px;
+      @include size(20px);
 
-      fill: var(--color-white);
-      transition: fill var(--transition-duration) ease;
+      fill: var(--reviewsArrowButtonColor);
+      @include transition((fill));
     }
   }
 }

@@ -1,3 +1,5 @@
+@use '@/styles/helpers' as *;
+
 .radio {
   display: flex;
   align-items: center;
@@ -5,7 +7,9 @@
 
   cursor: pointer;
 
-  &:hover {
+  @include transition((opacity));
+
+  @include hover {
     opacity: 0.7;
   }
 
@@ -16,14 +20,16 @@
   }
 
   &__emulator {
+    @include size(28px);
+
     position: relative;
-    width: 28px;
-    height: 28px;
 
     border: var(--border-width) solid var(--color-black);
     border-radius: 50%;
 
     &::after {
+      @include size(60%);
+
       content: '';
       position: absolute;
 
@@ -31,13 +37,8 @@
       left: 50%;
       transform: translate(-50%, -50%);
 
-      width: 16px;
-      height: 16px;
-
       background-color: var(--color-accent);
       border-radius: inherit;
-
-      transition: opacity var(--transition-duration) ease;
     }
   }
 }

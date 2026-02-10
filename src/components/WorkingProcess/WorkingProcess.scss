@@ -1,3 +1,5 @@
+@use '@/styles/helpers' as *;
+
 .process {
   &__list {
     display: flex;
@@ -19,17 +21,17 @@
     padding: 41px 60px;
 
     background-color: var(--color-gray);
-    border: var(--border-width) solid var(--color-dark);
+    border: var(--border);
     border-radius: var(--border-radius);
     box-shadow: var(--box-shadow);
 
-    transition-property: background-color, opacity;
-    transition-duration: var(--transition-duration);
-    transition-timing-function: ease;
+    @include transition((background-color, opacity));
 
-    &:not([open]):hover {
-      background-color: var(--color-accent);
-      opacity: 0.7;
+    @include hover {
+      &:not([open]) {
+        background-color: var(--color-accent);
+        opacity: 0.7;
+      }
     }
 
     &[open] {
@@ -64,16 +66,18 @@
     }
 
     &-indicator {
+      @include size(58px);
+
       position: relative;
-      width: 58px;
-      height: 58px;
 
       background-color: var(--color-gray);
-      border: var(--border-width) solid var(--color-dark);
+      border: var(--border);
       border-radius: 50%;
 
       &::before,
       &::after {
+        @include size(25px, 6px);
+
         content: '';
         position: absolute;
 
@@ -81,16 +85,13 @@
         left: 50%;
         transform: translate(-50%, -50%);
 
-        width: 25px;
-        height: 6px;
-
         background-color: var(--color-dark);
       }
 
       &::after {
         transform: translate(-50%, -50%) rotate(var(--indicatorRotate));
 
-        transition: transform var(--transition-duration) ease;
+        @include transition((transform));
       }
     }
 

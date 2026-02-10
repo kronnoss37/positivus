@@ -1,3 +1,5 @@
+@use '@/styles/helpers' as *;
+
 .review-card {
   --reviewCardPointerWidth: 40px;
   --reviewCardPointerOffsetLeft: 52px;
@@ -15,18 +17,17 @@
     border-radius: var(--border-radius);
 
     &::before {
+      @include size(var(--reviewCardPointerWidth));
+
       content: '';
       position: absolute;
 
       top: 100%;
       left: var(--reviewCardPointerOffsetLeft);
 
-      width: var(--reviewCardPointerWidth);
-      height: var(--reviewCardPointerWidth);
-
       background-color: var(--color-dark);
       border: inherit;
-      transform: translate(0, -50%) rotate(45deg); // зачем нужен translate
+      transform: translate(0, -50%) rotate(45deg);
 
       clip-path: polygon(100% 0%, 0% 100%, 100% 100%);
     }

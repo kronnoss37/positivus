@@ -1,3 +1,5 @@
+@use '@/styles/helpers' as *;
+
 .field {
   --fieldPaddingBlock: 18px;
   --fieldPaddingInline: 30px;
@@ -26,7 +28,7 @@
 
   &__label {
     font-size: 16px;
-    line-height: 1.4;
+    line-height: var(--line-height-medium);
   }
 
   &__input {
@@ -40,7 +42,7 @@
 
     transition: background-color var(--transition-duration) ease;
 
-    &:hover {
+    @include hover {
       background-color: var(--fieldInputHoverBgColor);
     }
 
