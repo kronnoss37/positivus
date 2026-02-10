@@ -1,7 +1,28 @@
 .field {
+  --fieldPaddingBlock: 18px;
+  --fieldPaddingInline: 30px;
+  --fieldBorderColor: var(--color-black);
+  --fieldBgColor: var(--color-white);
+  --fieldTextColor: var(--color-black);
+  --fieldPlaceholderColor: var(--color-gray-secondary);
+  --fieldInputHoverBgColor: var(--color-accent);
+
   display: flex;
   flex-direction: column;
   row-gap: 5px;
+
+  &--large-padding {
+    --fieldPaddingBlock: 22px;
+    --fieldPaddingInline: 35px;
+  }
+
+  &--dark {
+    --fieldBorderColor: var(--color-white);
+    --fieldBgColor: var(--color-dark-secondary);
+    --fieldTextColor: var(--color-accent);
+    --fieldPlaceholderColor: var(--color-white);
+    --fieldInputHoverBgColor: var(--color-dark);
+  }
 
   &__label {
     font-size: 16px;
@@ -9,16 +30,18 @@
   }
 
   &__input {
-    padding: 18px 30px;
+    padding: var(--fieldPaddingBlock) var(--fieldPaddingInline);
     width: 100%;
 
-    border: var(--border-width) solid var(--color-black);
+    color: var(--fieldTextColor);
+    background-color: var(--fieldBgColor);
+    border: var(--border-width) solid var(--fieldBorderColor);
     border-radius: var(--border-radius-medium);
 
     transition: background-color var(--transition-duration) ease;
 
     &:hover {
-      background-color: var(--color-accent);
+      background-color: var(--fieldInputHoverBgColor);
     }
 
     &:focus {
@@ -27,7 +50,7 @@
     }
 
     &::placeholder {
-      color: var(--color-gray-secondary);
+      color: var(--fieldPlaceholderColor);
     }
 
     &--textarea {

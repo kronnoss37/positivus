@@ -12,6 +12,7 @@ export interface FieldType {
     name: string
     placeholder: string
     isRequired: boolean
+    isHidden?: boolean
   }
   isTextarea: boolean
 }
@@ -19,12 +20,24 @@ export interface FieldType {
 const Field = ({
   className,
   label,
-  fieldProps: { type = 'text', id, name, placeholder, isRequired },
+  fieldProps: {
+    type = 'text',
+    id,
+    name,
+    placeholder,
+    isRequired,
+    isHidden = false,
+  },
   isTextarea,
 }: FieldType) => {
   return (
     <div className={classNames(className, 'field')}>
-      <label className="field__label" htmlFor={id}>
+      <label
+        className={classNames('field__label', {
+          'visually-hidden': isHidden,
+        })}
+        htmlFor={id}
+      >
         {label}
       </label>
       {isTextarea ? (
