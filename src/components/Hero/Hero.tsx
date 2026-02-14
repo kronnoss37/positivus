@@ -47,7 +47,7 @@ const Hero = () => {
   ]
 
   return (
-    <Section>
+    <Section isHiddenX>
       <div className="hero">
         <div className="hero__main">
           <div className="hero__body">

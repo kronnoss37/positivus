@@ -1,7 +1,12 @@
+@use '@/styles/helpers' as *;
+
 .section {
   padding-block: var(--section-padding-y);
 
   &__inner {
+    &--hidden-x {
+      overflow-x: hidden;
+    }
   }
 
   &__header {
@@ -10,6 +15,18 @@
     align-items: center;
     column-gap: 40px;
     margin-bottom: 80px;
+
+    @include tablet {
+      margin-bottom: 60px;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      row-gap: 30px;
+
+      text-align: center;
+      margin-bottom: 40px;
+    }
   }
 
   &__title {

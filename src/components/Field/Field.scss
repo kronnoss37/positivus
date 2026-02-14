@@ -13,6 +13,12 @@
   flex-direction: column;
   row-gap: 5px;
 
+  @include mobile {
+    --fieldPaddingInline: 20px;
+
+    row-gap: 10px;
+  }
+
   &--large-padding {
     --fieldPaddingBlock: 22px;
     --fieldPaddingInline: 35px;
@@ -58,6 +64,10 @@
     &--textarea {
       height: 190px;
       resize: none;
+
+      @include mobile {
+        height: 132px;
+      }
     }
   }
 }

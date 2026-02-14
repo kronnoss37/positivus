@@ -4,7 +4,7 @@ import Section from '@/components/Section'
 import './WorkingProcess.scss'
 
 type ProcessItem = {
-  itemNumber: string
+  id: number
   title: ReactNode
   description: ReactNode
 }
@@ -12,37 +12,37 @@ type ProcessItem = {
 const WorkingProcess = () => {
   const processItems: ProcessItem[] = [
     {
-      itemNumber: '01',
+      id: 1,
       title: 'Consultation',
       description:
         'During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.',
     },
     {
-      itemNumber: '02',
+      id: 2,
       title: 'Research and Strategy Development',
       description:
         'During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.',
     },
     {
-      itemNumber: '03',
+      id: 3,
       title: 'Implementation',
       description:
         'During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.',
     },
     {
-      itemNumber: '04',
+      id: 4,
       title: 'Monitoring and Optimization',
       description:
         'During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.',
     },
     {
-      itemNumber: '05',
+      id: 5,
       title: 'Reporting and Communication',
       description:
         'During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.',
     },
     {
-      itemNumber: '06',
+      id: 6,
       title: 'Continual Improvement',
       description:
         'During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.',
@@ -58,15 +58,12 @@ const WorkingProcess = () => {
     <Section {...ProcessData}>
       <div className="process">
         <ol className="process__list">
-          {processItems.map(({ itemNumber, title, description }) => (
-            <li key={itemNumber} className="process__item">
-              <details
-                className="process__accordion"
-                open={itemNumber === '01' ? true : false}
-              >
+          {processItems.map(({ id, title, description }, index) => (
+            <li key={id} className="process__item">
+              <details className="process__accordion" open={index === 0}>
                 <summary className="process__accordion-header">
                   <h3 className="process__accordion-title">
-                    <span>{itemNumber}</span>
+                    <span>{index < 9 ? `0${index + 1}` : index + 1}</span>
                     {title}
                   </h3>
                   <span className="process__accordion-indicator"></span>

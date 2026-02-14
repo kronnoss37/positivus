@@ -8,6 +8,12 @@
   flex-direction: column;
   row-gap: 48px;
 
+  @include mobile {
+    --reviewCardPointerWidth: 32px;
+    --reviewCardPointerOffsetLeft: 48px;
+    row-gap: 44px;
+  }
+
   &__body {
     position: relative;
 
@@ -15,6 +21,10 @@
 
     border: var(--border-width) solid var(--color-accent);
     border-radius: var(--border-radius);
+
+    @include mobile {
+      padding: 30px;
+    }
 
     &::before {
       @include size(var(--reviewCardPointerWidth));

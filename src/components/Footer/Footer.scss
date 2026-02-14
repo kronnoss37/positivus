@@ -1,11 +1,29 @@
 @use '@/styles/helpers' as *;
 
 .footer {
+  padding-top: 70px;
+
+  @include mobile {
+    padding-top: 50px;
+    padding-inline: 0;
+  }
+
   &__inner {
     padding: 55px 60px 50px;
     color: var(--color-white);
     background-color: var(--color-dark);
-    border-radius: var(--border-radius) var(--border-radius) 0 0;
+
+    @include mobile-above {
+      border-radius: var(--border-radius) var(--border-radius) 0 0;
+    }
+
+    @include mobile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      row-gap: 37px;
+      padding: 50px 20px 30px;
+    }
   }
 
   &__navigation {
@@ -14,13 +32,31 @@
     align-items: center;
     column-gap: 25px;
 
-    margin-bottom: 66px;
+    @include tablet {
+      flex-direction: column;
+      align-items: center;
+      row-gap: 37px;
+    }
+
+    @include mobile-above {
+      margin-bottom: 66px;
+    }
+
+    @include mobile {
+      display: contents;
+    }
   }
 
   &__menu {
     &-list {
       display: flex;
       column-gap: 40px;
+
+      @include mobile {
+        flex-direction: column;
+        align-items: center;
+        row-gap: 15px;
+      }
     }
 
     &-link {
@@ -34,6 +70,10 @@
   }
 
   &__socials {
+    @include tablet {
+      order: 1;
+    }
+
     &-list {
       display: flex;
       column-gap: 20px;
@@ -65,7 +105,18 @@
     justify-content: space-between;
     column-gap: 25px;
 
-    margin-bottom: 50px;
+    @include mobile-above {
+      margin-bottom: 50px;
+    }
+
+    @include mobile {
+      flex-direction: column;
+      row-gap: 37px;
+    }
+
+    @include mobile-s {
+      width: 100%;
+    }
   }
 
   &__info {
@@ -74,7 +125,9 @@
     align-items: flex-start;
     row-gap: 27px;
 
-    max-width: 332px;
+    @include tablet {
+      align-items: center;
+    }
 
     &-title {
       color: initial;
@@ -86,6 +139,10 @@
       row-gap: 20px;
 
       font-style: normal;
+
+      @include mobile {
+        text-align: center;
+      }
 
       a {
         text-decoration: underline;
@@ -103,13 +160,21 @@
     align-items: center;
     column-gap: 20px;
 
-    max-width: 634px;
     padding: 58px 40px;
     background-color: var(--color-dark-secondary);
     border-radius: var(--border-radius-medium);
 
+    @include desktop {
+      flex-direction: column;
+      align-items: normal;
+      row-gap: 22px;
+
+      width: 100%;
+      max-width: 450px;
+      padding: 30px;
+    }
+
     &-field {
-      width: 285px;
     }
 
     &-button {
@@ -123,6 +188,16 @@
     padding-top: 50px;
     border-top: var(--border-width) solid var(--color-white);
     line-height: var(--line-height-medium);
+
+    @include tablet {
+      flex-direction: column;
+      align-items: center;
+      row-gap: 15px;
+
+      order: 2;
+      width: 100%;
+      padding-top: 37px;
+    }
   }
 
   &__privacy-policy-link {

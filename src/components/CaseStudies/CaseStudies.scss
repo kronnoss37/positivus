@@ -1,14 +1,28 @@
 @use '@/styles/helpers' as *;
 
 .studies {
-  padding: 70px 60px;
-  background-color: var(--color-dark);
+  padding: 40px;
 
-  border-radius: var(--border-radius);
+  @include desktop-above {
+    padding: 70px 60px;
+  }
+
+  @include mobile-above {
+    color: var(--color-white);
+    background-color: var(--color-dark);
+    border-radius: var(--border-radius);
+  }
 
   &__list {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    @include mobile {
+      scroll-snap-type: x mandatory;
+      overflow-x: scroll;
+      width: 100vw;
+      column-gap: 20px;
+    }
   }
 
   &__item {
@@ -18,19 +32,33 @@
     flex-direction: column;
     row-gap: 20px;
 
-    &:not(:first-child) {
-      padding-left: var(--studiesItemPaddingX);
-      border-left: var(--border-width) solid var(--color-white);
+    @include desktop {
+      --studiesItemPaddingX: 32px;
     }
 
-    &:not(:last-child) {
-      padding-right: var(--studiesItemPaddingX);
+    @include mobile-above {
+      &:not(:first-child) {
+        padding-left: var(--studiesItemPaddingX);
+        border-left: var(--border-width) solid var(--color-white);
+      }
+
+      &:not(:last-child) {
+        padding-right: var(--studiesItemPaddingX);
+      }
+    }
+
+    @include mobile {
+      min-width: 350px;
+      padding: 42px 50px;
+      color: var(--color-white);
+      background-color: var(--color-dark);
+      border-radius: var(--border-radius);
+
+      scroll-snap-align: start;
     }
   }
 
   &__description {
-    max-width: 286px;
-    color: var(--color-white);
   }
 
   &__link {

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import classNames from 'classnames'
 
 import './Section.scss'
 
@@ -6,14 +7,24 @@ interface SectionProps {
   title?: ReactNode
   description?: ReactNode
   children: ReactNode
+  isHiddenX?: boolean
 }
 
-const Section = ({ title, description, children }: SectionProps) => {
+const Section = ({
+  title,
+  description,
+  children,
+  isHiddenX = false,
+}: SectionProps) => {
   const hasHeader = title || description
 
   return (
     <section className="section">
-      <div className="section__inner container">
+      <div
+        className={classNames('section__inner', 'container', {
+          'section__inner--hidden-x': isHiddenX,
+        })}
+      >
         {hasHeader && (
           <header className="section__header">
             <h2 className="section__title title-bg">{title}</h2>

@@ -97,7 +97,7 @@ const Services = () => {
             <img
               src={contactImage}
               alt=""
-              className="services__contact-image"
+              className="services__contact-image hidden-mobile"
               width={494}
               height={394}
             />

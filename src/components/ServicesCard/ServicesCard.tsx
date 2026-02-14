@@ -19,7 +19,7 @@ const ServicesCard = ({
   imageSrc,
 }: ServicesCardType) => {
   return (
-    <div
+    <article
       className={classNames('services-card', {
         [`services-card--${cardTheme}`]: !!cardTheme,
       })}
@@ -67,7 +67,7 @@ const ServicesCard = ({
         width={210}
         height={170}
       />
-    </div>
+    </article>
   )
 }
 

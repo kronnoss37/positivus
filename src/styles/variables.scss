@@ -28,4 +28,16 @@
   --font-family: 'Space Grotesk', 'sans-serif';
 
   --line-height-medium: 1.4;
+
+  @include desktop {
+    --section-padding-y: 50px;
+  }
+
+  @include tablet {
+    --section-padding-y: 40px;
+  }
+
+  @include mobile {
+    --section-padding-y: 30px;
+  }
 }

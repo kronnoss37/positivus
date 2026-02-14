@@ -2,14 +2,9 @@ import type { ReactNode } from 'react'
 import LogoLight from '@/assets/images/logo-light.svg'
 import Field, { type FieldType } from '@/components/Field'
 import Button from '@/components/Button'
+import menuItems from '@/constants/menuItems'
 
 import './Footer.scss'
-
-type MenuItem = {
-  id: number
-  label: string
-  href: string
-}
 
 type SocialItem = {
   id: number
@@ -18,34 +13,6 @@ type SocialItem = {
 }
 
 const Footer = () => {
-  const menuItems: MenuItem[] = [
-    {
-      id: 1,
-      label: 'About us',
-      href: '/',
-    },
-    {
-      id: 2,
-      label: 'Services',
-      href: '/',
-    },
-    {
-      id: 3,
-      label: 'Use Cases',
-      href: '/',
-    },
-    {
-      id: 4,
-      label: 'Pricing',
-      href: '/',
-    },
-    {
-      id: 5,
-      label: 'Blog',
-      href: '/',
-    },
-  ]
-
   const socialItems: SocialItem[] = [
     {
       id: 1,
@@ -142,8 +109,8 @@ const Footer = () => {
   }
 
   return (
-    <footer className="footer">
-      <div className="footer__inner container">
+    <footer className="footer container">
+      <div className="footer__inner">
         <div className="footer__navigation">
           <a href="/" className="footer__logo">
             <img

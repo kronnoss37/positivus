@@ -7,6 +7,10 @@
     row-gap: 30px;
 
     list-style: none;
+
+    @include mobile {
+      row-gap: 20px;
+    }
   }
 
   &__item {
@@ -34,6 +38,10 @@
       }
     }
 
+    @include mobile {
+      padding: 30px;
+    }
+
     &[open] {
       background-color: var(--color-accent);
 
@@ -53,30 +61,46 @@
       cursor: pointer;
       list-style: none;
       user-select: none; // для того, чтобы текст нельзя было выделить
+
+      @include mobile {
+        column-gap: 28px;
+      }
     }
 
     &-title {
+      @include fluid-text(30, 18);
+
       display: flex;
       align-items: center;
       column-gap: 25px;
 
+      @include mobile {
+        column-gap: 33px;
+      }
+
       & > span {
-        font-size: 60px;
+        @include fluid-text(60, 30);
       }
     }
 
     &-indicator {
+      @include flex-center;
       @include size(58px);
 
       position: relative;
+      flex-shrink: 0;
 
       background-color: var(--color-gray);
       border: var(--border);
       border-radius: 50%;
 
+      @include mobile {
+        @include size(30px);
+      }
+
       &::before,
       &::after {
-        @include size(25px, 6px);
+        @include size(45%, 10%);
 
         content: '';
         position: absolute;

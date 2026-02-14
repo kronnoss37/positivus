@@ -1,12 +1,14 @@
 @use 'variables' as *;
+@use './helpers' as *;
 
 body {
+  @include fluid-text(18, 16);
+
   display: flex;
   flex-direction: column;
 
   font-family: var(--font-family);
   font-weight: 400;
-  font-size: 18px;
   line-height: 1.28;
 
   color: var(--color-black);
@@ -22,19 +24,19 @@ h4 {
 }
 
 h1 {
-  font-size: 60px;
+  @include fluid-text(60, 43);
 }
 
 h2 {
-  font-size: 40px;
+  @include fluid-text(40, 36);
 }
 
 h3 {
-  font-size: 30px;
+  @include fluid-text(30, 26);
 }
 
 h4 {
-  font-size: 20px;
+  @include fluid-text(20, 18);
 }
 
 .container {
@@ -44,14 +46,17 @@ h4 {
 }
 
 .visually-hidden {
-  position: absolute !important;
-  width: 1px !important;
-  height: 1px !important;
-  margin: -1px !important;
-  border: 0 !important;
-  padding: 0 !important;
-  white-space: nowrap !important;
-  clip-path: inset(100%) !important;
-  clip: rect(0 0 0 0) !important;
-  overflow: hidden !important;
+  @include visually-hidden;
+}
+
+.hidden-mobile {
+  @include mobile {
+    display: none !important;
+  }
+}
+
+.visible-mobile {
+  @include mobile-above {
+    display: none !important;
+  }
 }

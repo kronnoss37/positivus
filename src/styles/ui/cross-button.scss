@@ -1,0 +1,35 @@
+@use '@/styles/helpers' as *;
+
+.cross-button {
+  @include size(48px);
+  position: relative;
+  border-radius: var(--border-radius-medium);
+
+  @include transition((background-color));
+
+  @include hover {
+    background-color: var(--color-accent);
+  }
+
+  &::after,
+  &::before {
+    @include size(65%, 2px);
+
+    content: '';
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    background-color: var(--color-black);
+    border-radius: 5px;
+  }
+
+  &::before {
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+
+  &::after {
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }
+}

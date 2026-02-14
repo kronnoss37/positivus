@@ -3,7 +3,7 @@
 
 @function fluid($max, $min) {
   $maxViewportWidth: $container-desktop-width;
-  $minViewportWidth: $container-mobile-width;
+  $minViewportWidth: $mobile-width;
 
   $maxSize: math.div($max, 16);
   $minSize: math.div($min, 16);

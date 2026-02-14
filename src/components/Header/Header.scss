@@ -3,20 +3,54 @@
 .header {
   padding-top: 60px;
 
+  @include desktop {
+    padding-top: 30px;
+  }
+
+  @include mobile {
+    padding-top: 15px;
+  }
+
   &__inner {
     display: flex;
     justify-content: space-between;
     align-items: center;
     column-gap: 40px;
+
+    @include tablet {
+      column-gap: 25px;
+    }
+  }
+
+  &__logo {
+    @include tablet {
+      max-width: 120px;
+    }
+
+    @include mobile {
+      max-width: 144px;
+    }
   }
 
   &__menu {
     margin-left: auto;
     font-size: 20px;
 
+    @include desktop {
+      font-size: 18px;
+    }
+
+    @include tablet {
+      font-size: 16px;
+    }
+
     &-list {
       display: flex;
       column-gap: 40px;
+
+      @include desktop {
+        column-gap: 20px;
+      }
     }
 
     &-link {
@@ -51,6 +85,49 @@
           transform: translate(-50%) scaleX(1);
         }
       }
+    }
+  }
+
+  &__button {
+    @include desktop {
+      font-size: 18px;
+      padding: 15px 25px;
+    }
+
+    @include tablet {
+      font-size: 16px;
+      padding: 14px 18px;
+    }
+  }
+
+  &__burger-button {
+    @include size(48px);
+
+    position: relative;
+    border-radius: var(--border-radius-medium);
+
+    @include transition((background-color));
+
+    @include hover {
+      background-color: var(--color-accent);
+    }
+
+    &::after {
+      @include size(50%, 2px);
+
+      content: '';
+      position: absolute;
+
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      background-color: var(--color-black);
+      border-radius: 5px;
+
+      box-shadow:
+        0 -8px,
+        0 8px;
     }
   }
 }
