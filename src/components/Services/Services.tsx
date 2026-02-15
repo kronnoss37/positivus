@@ -1,6 +1,7 @@
 import Section from '@/components/Section'
-import ServicesCard from '@/components/ServicesCard'
-import type { ServicesCardType } from '@/components/ServicesCard'
+import ServicesCard, {
+  type ServicesCardProps as ServicesCardType,
+} from '@/components/ServicesCard'
 import Button from '@/components/Button'
 
 import servicesImages from '@/assets/images/services'

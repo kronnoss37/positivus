@@ -1,5 +1,5 @@
 import TeamCard from './TeamCard'
-import type { TeamCardType } from './TeamCard'
+import type { TeamCardProps } from './TeamCard'
 
-export type { TeamCardType }
+export type { TeamCardProps }
 export default TeamCard

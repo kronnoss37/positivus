@@ -2,7 +2,7 @@ import type { ChangeEvent } from 'react'
 
 import './Radio.scss'
 
-interface RadioType {
+interface RadioProps {
   name: string
   value: string
   label: string
@@ -10,7 +10,7 @@ interface RadioType {
   onChange: (event: ChangeEvent<HTMLInputElement>) => void
 }
 
-const Radio = ({ name, value, label, checked, onChange }: RadioType) => {
+const Radio = ({ name, value, label, checked, onChange }: RadioProps) => {
   return (
     <label className="radio">
       <input

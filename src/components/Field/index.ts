@@ -1,4 +1,4 @@
-import Field, { type FieldType } from './Field'
+import Field, { type FieldProps } from './Field'
 
-export type { FieldType }
+export type { FieldProps }
 export default Field

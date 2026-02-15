@@ -3,11 +3,11 @@ import menuItems from '@/constants/menuItems'
 
 import './MobileOverlay.scss'
 
-type mobileOverlayType = {
+interface mobileOverlayProps {
   dialogRef: React.RefObject<HTMLDialogElement | null>
 }
 
-const MobileOverlay = ({ dialogRef }: mobileOverlayType) => {
+const MobileOverlay = ({ dialogRef }: mobileOverlayProps) => {
   return (
     <dialog
       ref={dialogRef}

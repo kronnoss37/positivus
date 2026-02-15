@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import LogoLight from '@/assets/images/logo-light.svg'
-import Field, { type FieldType } from '@/components/Field'
+import Field, { type FieldProps as FieldType } from '@/components/Field'
 import Button from '@/components/Button'
 import menuItems from '@/constants/menuItems'
 
@@ -97,7 +97,7 @@ const Footer = () => {
 
   const emailField: FieldType = {
     label: 'Email',
-    fieldProps: {
+    field: {
       type: 'email',
       id: 'subscribe-email',
       name: 'email',

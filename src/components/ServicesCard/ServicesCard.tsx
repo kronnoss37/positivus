@@ -1,7 +1,7 @@
 import classNames from 'classnames'
 import './ServicesCard.scss'
 
-export type ServicesCardType = {
+export interface ServicesCardProps {
   id: number
   cardTheme?: 'accent' | 'dark'
   title: {
@@ -17,7 +17,7 @@ const ServicesCard = ({
   title,
   linkTheme,
   imageSrc,
-}: ServicesCardType) => {
+}: ServicesCardProps) => {
   return (
     <article
       className={classNames('services-card', {

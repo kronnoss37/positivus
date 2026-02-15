@@ -2,7 +2,7 @@ import { useState, type ChangeEvent } from 'react'
 import Section from '@/components/Section'
 import Button from '@/components/Button'
 import Radios, { type RadioOption } from '@/components/Radios'
-import Field, { type FieldType } from '@/components/Field'
+import Field, { type FieldProps as FieldType } from '@/components/Field'
 
 import './ContactUs.scss'
 
@@ -26,7 +26,7 @@ const ContactUs = () => {
   const fields: FieldType[] = [
     {
       label: 'Name',
-      fieldProps: {
+      field: {
         type: 'text',
         id: 'name',
         name: 'name',
@@ -37,7 +37,7 @@ const ContactUs = () => {
     },
     {
       label: 'Email*',
-      fieldProps: {
+      field: {
         type: 'email',
         id: 'email',
         name: 'email',
@@ -48,7 +48,7 @@ const ContactUs = () => {
     },
     {
       label: 'Message*',
-      fieldProps: {
+      field: {
         id: 'message',
         name: 'message',
         placeholder: 'Message',
@@ -79,8 +79,8 @@ const ContactUs = () => {
             onChange={handleRadioChange}
           />
           <div className="contact-us__body">
-            {fields.map((field) => (
-              <Field key={field.fieldProps.id} {...field} />
+            {fields.map((fieldItem) => (
+              <Field key={fieldItem.field.id} {...fieldItem} />
             ))}
           </div>
           <Button className="contact-us__button" type="submit">

@@ -3,10 +3,10 @@ import classNames from 'classnames'
 
 import './Field.scss'
 
-export interface FieldType {
+export interface FieldProps {
   className?: string
   label: ReactNode
-  fieldProps: {
+  field: {
     type?: string
     id: string
     name: string
@@ -17,19 +17,16 @@ export interface FieldType {
   isTextarea: boolean
 }
 
-const Field = ({
-  className,
-  label,
-  fieldProps: {
+const Field = ({ className, label, field, isTextarea }: FieldProps) => {
+  const {
     type = 'text',
     id,
     name,
     placeholder,
     isRequired,
     isHidden = false,
-  },
-  isTextarea,
-}: FieldType) => {
+  } = field
+
   return (
     <div className={classNames(className, 'field')}>
       <label

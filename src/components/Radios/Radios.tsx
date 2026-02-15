@@ -9,7 +9,7 @@ export type RadioOption = {
   label: string
 }
 
-interface RadiosType {
+interface RadiosProps {
   className?: string
   options: RadioOption[]
   name: string
@@ -23,7 +23,7 @@ const Radios = ({
   name,
   checkedValue,
   onChange,
-}: RadiosType) => {
+}: RadiosProps) => {
   return (
     // fieldset???
     <div className={classNames(className, 'radios')}>

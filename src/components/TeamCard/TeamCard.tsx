@@ -1,6 +1,6 @@
 import './TeamCard.scss'
 
-export type TeamCardType = {
+export interface TeamCardProps {
   id: number
   header: {
     imageSrc: string
@@ -11,10 +11,9 @@ export type TeamCardType = {
   description: string
 }
 
-const TeamCard = ({
-  header: { imageSrc, fullname, post, linkedinLink },
-  description,
-}: TeamCardType) => {
+const TeamCard = ({ header, description }: TeamCardProps) => {
+  const { imageSrc, fullname, post, linkedinLink } = header
+
   return (
     <article className="team-card">
       <header className="team-card__header">

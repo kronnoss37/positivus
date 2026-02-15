@@ -1,5 +1,5 @@
 import ReviewCard from './ReviewCard'
-import type { ReviewCardType } from './ReviewCard'
+import type { ReviewCardProps } from './ReviewCard'
 
-export type { ReviewCardType }
+export type { ReviewCardProps }
 export default ReviewCard

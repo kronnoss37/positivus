@@ -1,5 +1,5 @@
 import ServicesCard from './ServicesCard'
-import type { ServicesCardType } from './ServicesCard'
+import type { ServicesCardProps } from './ServicesCard'
 
-export type { ServicesCardType }
+export type { ServicesCardProps }
 export default ServicesCard

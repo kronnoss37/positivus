@@ -1,14 +1,14 @@
 import type { ReactNode } from 'react'
 import './ReviewCard.scss'
 
-export type ReviewCardType = {
+export interface ReviewCardProps {
   id: number
   quote: ReactNode
   fullname: ReactNode
   company: ReactNode
 }
 
-const ReviewCard = ({ quote, fullname, company }: ReviewCardType) => {
+const ReviewCard = ({ quote, fullname, company }: ReviewCardProps) => {
   return (
     <blockquote className="review-card">
       <div className="review-card__body">
