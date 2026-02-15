@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import LogoLight from '@/assets/images/logo-light.svg'
-import Field, { type FieldProps as FieldType } from '@/components/Field'
-import Button from '@/components/Button'
+import Field, { type FieldProps as FieldType } from '@/components/ui/Field'
+import Button from '@/components/ui/Button'
 import menuItems from '@/constants/menuItems'
 
 import './Footer.scss'

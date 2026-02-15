@@ -1,8 +1,8 @@
 import { useState, type ChangeEvent } from 'react'
-import Section from '@/components/Section'
-import Button from '@/components/Button'
-import Radios, { type RadioOption } from '@/components/Radios'
-import Field, { type FieldProps as FieldType } from '@/components/Field'
+import Section from '@/components/ui/Section'
+import Button from '@/components/ui/Button'
+import Radios, { type RadioOption } from '@/components/ui/Radios'
+import Field, { type FieldProps as FieldType } from '@/components/ui/Field'
 
 import './ContactUs.scss'
 

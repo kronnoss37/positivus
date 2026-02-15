@@ -1,9 +1,9 @@
 import { useState } from 'react'
-import Section from '@/components/Section'
+import Section from '@/components/ui/Section'
 import ReviewCard, {
   type ReviewCardProps as ReviewCardType,
-} from '@/components/ReviewCard'
-import Pagination from '@/components/Pagination'
+} from '@/components/sections/ReviewCard'
+import Pagination from '@/components/ui/Pagination'
 
 import './Reviews.scss'
 

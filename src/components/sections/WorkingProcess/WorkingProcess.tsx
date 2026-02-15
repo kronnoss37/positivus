@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import Section from '@/components/Section'
+import Section from '@/components/ui/Section'
 
 import './WorkingProcess.scss'
 

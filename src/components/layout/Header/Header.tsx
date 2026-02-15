@@ -1,7 +1,7 @@
 import { useRef } from 'react'
-import Button from '../Button'
+import Button from '@/components/ui/Button'
 import menuItems from '@/constants/menuItems'
-import MobileOverlay from '@/components/MobileOverlay'
+import MobileOverlay from '@/components/layout/MobileOverlay'
 
 import './Header.scss'
 import logo from '@/assets/images/logo.svg'

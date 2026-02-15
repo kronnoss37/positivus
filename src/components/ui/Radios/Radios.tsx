@@ -1,6 +1,6 @@
 import type { ChangeEvent } from 'react'
 import classNames from 'classnames'
-import Radio from '@/components/Radio'
+import Radio from '@/components/ui/Radio'
 
 import './Radios.scss'
 

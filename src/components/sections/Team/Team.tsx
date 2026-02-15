@@ -1,8 +1,8 @@
-import Section from '@/components/Section'
-import Button from '@/components/Button'
+import Section from '@/components/ui/Section'
+import Button from '@/components/ui/Button'
 import TeamCard, {
   type TeamCardProps as TeamCardType,
-} from '@/components/TeamCard'
+} from '@/components/sections/TeamCard'
 
 import teamImages from '@/assets/images/team'
 import './Team.scss'
